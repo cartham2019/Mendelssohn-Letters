@@ -7,3 +7,5 @@ permalink: /collection-context.html
 # Collection Context
 
 This page describes how excellent the letters included are, describing the importance of the collection and its place in Mendelssohn's career.
+
+{% include feature/cloud.html fields="locations" min="1" %}
