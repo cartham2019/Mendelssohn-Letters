@@ -51,14 +51,17 @@ custom-foot: js/timeline-js.html
                 <div class="row">
                     {%- assign inYear = items | where_exp: 'item', 'item[field] contains year' -%}
                     {% for item in inYear %}
-                    {%- assign item_id = item.objectid -%}
-                    {%- assign child_items = site.data[site.metadata] | where_exp: 'child', 'child.parentid == item_id' -%}
-                    {%- assign image_children = child_items | where_exp: 'child', 'child.format contains "image"' -%}
-                    {%- assign image_child = image_children | first -%}
+                    {%- assign image_child_filename = nil -%}
+                    {%- for child in site.data[site.metadata] -%}
+                    {%- if child.parentid == item.objectid and child.format contains 'image' and child.filename -%}
+                    {%- assign image_child_filename = child.filename -%}
+                    {%- break -%}
+                    {%- endif -%}
+                    {%- endfor -%}
                     <div class="col-lg-4 col-md-6" data-timeline-date="{{ item[field] | date: '%Y-%m-%d' }}">
                         <a href="{% if item.parentid == nil %}{{ '/item.html' | relative_url | append: '?id=' | append: item.objectid }}{% elsif item.parentid %}{{ '/item.html' | relative_url | append: '?id=' | append: item.parentid | relative_url }}#{{ item.objectid }}{% endif %}" >
-                            {% if item.format contains 'image' or item.youtubeid or image_child.filename %}
-                            <img class="lazyload img-thumbnail timeline-thumb" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 2'%3E%3C/svg%3E" data-src="{% if item.youtubeid %}{{ 'https://img.youtube.com/vi/' | append: item.youtubeid | append: '/hqdefault.jpg' | relative_url }}{% elsif item.format contains 'image' %}{% if item.filename contains '/' %}{{ item.filename }}{% else %}{{ item.filename | prepend: '/objects/' | relative_url }}{% endif %}{% elsif image_child.filename contains '/' %}{{ image_child.filename }}{% else %}{{ image_child.filename | prepend: '/objects/' | relative_url }}{% endif %}" alt="{{ item.title | escape }}" data-bs-toggle="tooltip" data-bs-placement="bottom" title="{{ item.title | escape }} | {{ item.date | escape }}">
+                            {% if item.format contains 'image' or item.youtubeid or image_child_filename %}
+                            <img class="lazyload img-thumbnail timeline-thumb" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 2'%3E%3C/svg%3E" data-src="{% if item.youtubeid %}{{ 'https://img.youtube.com/vi/' | append: item.youtubeid | append: '/hqdefault.jpg' | relative_url }}{% elsif item.format contains 'image' %}{% if item.filename contains '/' %}{{ item.filename }}{% else %}{{ item.filename | prepend: '/objects/' | relative_url }}{% endif %}{% elsif image_child_filename contains '/' %}{{ image_child_filename }}{% else %}{{ image_child_filename | prepend: '/objects/' | relative_url }}{% endif %}" alt="{{ item.title | escape }}" data-bs-toggle="tooltip" data-bs-placement="bottom" title="{{ item.title | escape }} | {{ item.date | escape }}">
                             {% else %}
                             <div class="card"> 
                                 <div class="card-body text-center">
@@ -85,12 +88,3 @@ custom-foot: js/timeline-js.html
     </tbody>
 </table>
 
-<script>
-document.querySelectorAll('#timeline .row').forEach(function (row) {
-    Array.from(row.children)
-        .sort(function (a, b) {
-            return (a.dataset.timelineDate || '').localeCompare(b.dataset.timelineDate || '');
-        })
-        .forEach(function (card) { row.appendChild(card); });
-});
-</script>
