@@ -8,8 +8,6 @@ credits: true
 # Look in _includes/feature for options to easily add features to the page
 ---
 
-{% include feature/jumbotron.html objectid="mendelssohn_00001_1" %}
-
 # Technical Details
 Each item in this collection consists of jpeg images downloaded from the holding institution. Each page of a letter is its own image file which are nested as children to the parent item. Each item's metadata includes a link to the record from the holding institution where users can find archival TIFF scans. Metadata fields and guidance can be found [here](metadataprofile.html)
 
