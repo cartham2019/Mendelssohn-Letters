@@ -3,7 +3,7 @@ title: Collection Context
 layout: page
 permalink: /collection-context.html
 ---
-{% include feature/image.html objectid="Mendelssohn-1829-portrait.jpg" %}
+{% include feature/image.html objectid="Mendelssohn-Letters/objects/Mendelssohn-1829-portrait.jpg" %}
 # Collection Context
 This site hosts a pilot collection of 24 outgoing letters from Mendelssohn's correspondence dating from his 1829 tour of Britain. Addressed primarily to his family back in Berlin, they trace his activities from April to September 1829. This journey proved to be a formative period for the young composer. Scotland provided inspiration for the *Hebrides Overture* MWV P 7 and the *Symphony No. 3* MWV N 18. Professionally, the tour afforded him opportunities to build relationships with prominent figures, musical and otherwise. It also marked the beginning of his successes with the British public as a conductor, pianist and composer.
 Readers are able to browse the letters by subject, date, and location, supported by the metadata which is described [here](metadataprofile.md).
