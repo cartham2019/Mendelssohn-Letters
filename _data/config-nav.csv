@@ -7,6 +7,6 @@ Locations,/locations.html,Explore
 Map,/map.html,Explore
 Background,/collection-context.html,
 Technical Information,,
-Technical Details,/about.html,Data
-Data,/data.html,Data
-Metadata Application Profile,/metadataprofile.html,Data
+Technical Details,/about.html,Technical Information
+Data,/data.html,Technical Information
+Metadata Application Profile,/metadataprofile.html,Technical Information
