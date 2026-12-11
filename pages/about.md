@@ -6,7 +6,7 @@ credits: true
 ---
 # Technical Details
 
-Each item in this collection consists of jpeg images downloaded from scans created by the holding institution. Records include a link to the original item where users can view any digitization procedures and archival TIFF copies made available by the holding institution. I did not carry out any processing on these files, as the quality of the scans was already good. Transcriptions are also provided via link to the FMB-Correspondence project. Additional details about metadata fields can be found [here](metadataprofile.html)
+This project did not involve digitization of original letters. Each item in this collection consists of jpeg images downloaded from scans created by the holding institution. Records include a link to the original item where users can view any digitization procedures and archival TIFF copies made available by the holding institution. I did not carry out any processing on these files, as the quality of the scans was already good. Transcriptions are also provided via link to the FMB-Correspondence project. Additional details about metadata fields can be found [here](metadataprofile.html)
 
 # Rights Statement
 
