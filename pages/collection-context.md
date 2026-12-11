@@ -3,6 +3,7 @@ title: Collection Context
 layout: page
 permalink: /collection-context.html
 ---
+# Collection Context
 ![Mendelssohn portrait](objects/Mendelssohn-1829-portrait.jpg)
     
 # Background
