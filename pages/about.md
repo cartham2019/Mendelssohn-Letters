@@ -2,19 +2,18 @@
 title: About
 layout: about
 permalink: /about.html
-# include CollectionBuilder info at bottom
 credits: true
-# Edit the markdown on in this file to describe your collection
-# Look in _includes/feature for options to easily add features to the page
 ---
-
 # Technical Details
+
 Each item in this collection consists of jpeg images downloaded from the holding institution. Each page of a letter is its own image file which are nested as children to the parent item. Each item's metadata includes a link to the record from the holding institution where users can find archival TIFF scans. Metadata fields and guidance can be found [here](metadataprofile.html)
 
 # Rights Statement
+
 The New York Public Library indicates that these items are in the public domain. Each item's metadata includes a link to the relevant [rightsstatement](rightsstatements.org).
 
 # References (also available on the MAP)
+
 CollectionBuilder. “CollectionBuilder-GH Metadata.” CollectionBuilder Docs. Accessed October 21, 2026. https://collectionbuilder.github.io/cb-docs/docs/metadata/gh_metadata/.
 Felix Mendelssohn Bartholdy Correspondence Online-Ausgabe (FMB-C). Humboldt-Universität zu Berlin, 2023. Accessed October 21, 2026. https://www.felix-mendelssohn-bartholdy.org/.
 Getty Research Institute. “Getty Thesaurus of Geographic Names Online.” J. Paul Getty Trust. Accessed October 21, 2026. https://www.getty.edu/research/tools/vocabularies/tgn/index.html.
